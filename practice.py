@@ -1,0 +1,1 @@
+print('Albert Einstein once said, <i>"A person who never made a mistake never tried anything new."</i>')

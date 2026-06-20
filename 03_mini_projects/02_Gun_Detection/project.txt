@@ -1,0 +1,20 @@
+What is a Cascade (in OpenCV)?
+
+A cascade classifier is a machine learning model used for object detection.
+It was very popular before deep learning became dominant.
+It is commonly used for:
+Face detection
+Eye detection
+Smile detection
+And yes… sometimes gun detection (if trained)
+
+What is a Haar Cascade?
+
+A pre-trained XML file containing learned features of an object.
+gun_cascade = cv2.CascadeClassifier("gun.xml")
+That gun.xml file contains trained data that helps detect guns.
+
+What is a Cascade Classifier?
+
+A Cascade Classifier is:
+A machine learning algorithm used to detect objects in images or videos.
